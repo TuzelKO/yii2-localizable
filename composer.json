@@ -1,0 +1,44 @@
+{
+    "name": "tuzelko/yii2-localizable",
+    "description": "Localization extension for Yii2 framework",
+    "type": "yii2-extension",
+    "keywords": ["yii2", "extension", "localization", "i18n", "translation", "behavior"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Eugene Frost"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.0",
+        "yiisoft/yii2": "~2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "tuzelko\\yii\\localization\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "tuzelko\\yii\\localization\\tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "bootstrap": "tuzelko\\yii\\localization\\Bootstrap"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ]
+}
